@@ -1,0 +1,20 @@
+.contenedor {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.encabezado {
+  margin-bottom: 1.5rem;
+}
+
+.encabezado__titulo {
+  margin: 0 0 0.4rem 0;
+  font-size: 1.75rem;
+  color: #0f172a;
+}
+
+.encabezado__subtitulo {
+  margin: 0;
+  color: #475569;
+}
